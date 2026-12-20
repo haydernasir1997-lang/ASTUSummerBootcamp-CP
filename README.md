@@ -38,6 +38,7 @@
 | [0905-sort-array-by-parity](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1582-special-positions-in-a-binary-matrix) |
@@ -97,6 +98,7 @@
 | [0268-missing-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0594-longest-harmonious-subsequence) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/3678-smallest-absent-positive-greater-than-average) |
@@ -201,6 +203,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0594-longest-harmonious-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2607-make-k-subarray-sums-equal](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2607-make-k-subarray-sums-equal) |
@@ -398,4 +401,8 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0010-regular-expression-matching) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
