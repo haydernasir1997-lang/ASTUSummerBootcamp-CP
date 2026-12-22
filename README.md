@@ -36,6 +36,7 @@
 | [0867-transpose-matrix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0905-sort-array-by-parity) |
+| [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -170,6 +171,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0832-flipping-an-image](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0905-sort-array-by-parity) |
+| [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1768-merge-strings-alternately) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -204,6 +206,7 @@
 | [0414-third-maximum-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0414-third-maximum-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0594-longest-harmonious-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0905-sort-array-by-parity) |
+| [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -237,6 +240,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0011-container-with-most-water) |
 | [0624-maximum-distance-in-arrays](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0624-maximum-distance-in-arrays) |
+| [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2029-stone-game-ix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2029-stone-game-ix) |
