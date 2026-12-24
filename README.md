@@ -42,6 +42,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -78,6 +79,7 @@
 | [0836-rectangle-overlap](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2029-stone-game-ix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2029-stone-game-ix) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2607-make-k-subarray-sums-equal](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2607-make-k-subarray-sums-equal) |
@@ -209,6 +211,7 @@
 | [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -242,6 +245,7 @@
 | [0624-maximum-distance-in-arrays](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0624-maximum-distance-in-arrays) |
 | [0969-pancake-sorting](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0969-pancake-sorting) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2029-stone-game-ix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2029-stone-game-ix) |
 | [2607-make-k-subarray-sums-equal](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2607-make-k-subarray-sums-equal) |
@@ -394,6 +398,7 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/0877-stone-game) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2029-stone-game-ix](https://github.com/haydernasir1997-lang/ASTUSummerBootcamp-CP/tree/master/2029-stone-game-ix) |
 ## Zero-Sum Game
 |  |
